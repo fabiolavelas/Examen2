@@ -1,0 +1,21 @@
+{
+  "name": "actividad2-login-rabbitmq",
+  "version": "1.0.0",
+  "description": "API de registro/login con RabbitMQ y SQLite",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "worker": "node src/worker.js",
+    "dev": "concurrently \"npm run worker\" \"npm run start\""
+  },
+  "dependencies": {
+    "amqplib": "^0.10.8",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.5"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
